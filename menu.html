@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BarBazul Menu | Taste the Flame</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">BarBazul</div>
+    <nav id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </header>
+
+  <section class="menu reveal">
+    <h2>Our Full Menu</h2>
+    <p class="menu-intro">From the first bite to the last sip — every dish at <strong>BarBazul</strong> is prepared to ignite your senses.</p>
+
+    <!-- Category Filters -->
+    <div class="menu-filters">
+      <button class="filter-btn active" onclick="filterMenu('all')">All</button>
+      <button class="filter-btn" onclick="filterMenu('starters')">Starters</button>
+      <button class="filter-btn" onclick="filterMenu('mains')">Mains</button>
+      <button class="filter-btn" onclick="filterMenu('desserts')">Desserts & Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid">
+      <!-- Starters -->
+      <div class="menu-item starters">
+        <img src="Assets/menu/garlic bread.jpg" alt="Garlic Bread">
+        <h3>Garlic Bread Bites</h3>
+        <p>Freshly baked baguette topped with garlic butter and herbs.</p>
+        <span>R65</span>
+      </div>
+      <div class="menu-item starters">
+        <img src="Assets/menu/wings.jpg" alt="Buffalo Wings">
+        <h3>Buffalo Wings</h3>
+        <p>Crispy wings tossed in spicy house sauce with blue cheese dip.</p>
+        <span>R95</span>
+      </div>
+
+      <!-- Mains -->
+      <div class="menu-item mains">
+        <img src="Assets/menu/Ribeye.jpg" alt="Ribeye Steak">
+        <h3>Ribeye Supreme</h3>
+        <p>Richly marbled ribeye cooked medium-rare with herb butter.</p>
+        <span>R220</span>
+      </div>
+      <div class="menu-item mains">
+        <img src="Assets/menu/sirloin.jpg" alt="Sirloin">
+        <h3>Signature Sirloin</h3>
+        <p>Perfectly seared sirloin served with creamy peppercorn sauce.</p>
+        <span>R190</span>
+      </div>
+      <div class="menu-item mains">
+        <img src="Assets/menu/T-bone.jpg" alt="T-Bone">
+        <h3>T-Bone Classic</h3>
+        <p>Thick, juicy cut grilled to perfection and served with steak fries.</p>
+        <span>R240</span>
+      </div>
+      <div class="menu-item mains">
+        <img src="Assets/menu/Beef Burger.jpg" alt="Burger">
+        <h3>Smoked Beef Burger</h3>
+        <p>Homemade beef patty, cheddar melt, and caramelized onions.</p>
+        <span>R160</span>
+      </div>
+
+      <!-- Desserts & Drinks -->
+      <div class="menu-item desserts">
+        <img src="Assets/menu/Brownie.jpg" alt="Brownie">
+        <h3>Chocolate Lava Brownie</h3>
+        <p>Warm chocolate brownie with molten center and vanilla ice cream.</p>
+        <span>R85</span>
+      </div>
+      <div class="menu-item desserts">
+        <img src="Assets/menu/Mojito.jpg" alt="Cocktail">
+        <h3>Berry Mojito</h3>
+        <p>Fresh mint, lime, and berries mixed with sparkling soda and rum.</p>
+        <span>R95</span>
+      </div>
+      <div class="menu-item desserts">
+        <img src="Assets/menu/Red Wine.jpg" alt="Wine">
+        <h3>House Red Wine</h3>
+        <p>Premium dry red wine, the perfect steak companion.</p>
+        <span>R95</span>
+      </div>
+    </div>
+
+    <div class="back-home">
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 BarBazul Steak House | Taste the Flame</p>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/27783038747?text=Hi%20BarBazul!%20I’d%20like%20to%20make%20a%20reservation."
+     class="whatsapp-btn"
+     target="_blank"
+     aria-label="Chat on WhatsApp">💬</a>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

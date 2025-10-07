@@ -1,0 +1,320 @@
+
+/* ===== GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  letter-spacing: 1px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #e63946;
+}
+
+#nav-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+#nav-links a:hover,
+#nav-links a.active {
+  color: #e63946;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.5em;
+  cursor: pointer;
+}
+
+/* ===== HERO SECTION ===== */
+/* ===== VIDEO HERO BACKGROUND ===== */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* centers vertically */
+  text-align: center;
+  overflow: hidden;
+  padding-top: 80px; /* prevents overlap from fixed navbar */
+  box-sizing: border-box;
+}
+
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== WHATSAPP BUTTON ===== */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  z-index: 200;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  background: #1ebe57;
+}
+
+
+.cta {
+  background: #e63946;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta:hover {
+  background: #ff5b61;
+}
+
+/* ===== ABOUT / CONTACT ===== */
+section {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.about p, .contact p {
+  color: #ccc;
+  max-width: 700px;
+  margin: 20px auto;
+  line-height: 1.6;
+}
+
+/* ===== MENU PAGE ===== */
+.menu-intro {
+  color: #ccc;
+  max-width: 600px;
+  margin: 10px auto 40px;
+  line-height: 1.5;
+}
+
+.menu-filters {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.filter-btn {
+  background: none;
+  color: #fff;
+  border: 1px solid #e63946;
+  padding: 10px 18px;
+  border-radius: 25px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #e63946;
+  color: #fff;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.menu-item {
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-item:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(230, 57, 70, 0.3);
+}
+
+.menu-item h3 {
+  color: #e63946;
+  margin-top: 10px;
+}
+
+.menu-item p {
+  padding: 0 15px;
+  font-size: 0.9rem;
+  color: #bbb;
+  margin: 10px 0;
+}
+
+.menu-item span {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.back-home a {
+  color: #e63946;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 40px;
+}
+
+footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* ===== ANIMATIONS ===== */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== REVIEWS SECTION ===== */
+.reviews {
+  background: #1a1a1a;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+.reviews h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+}
+.reviews-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.review-card {
+  background: #292929;
+  border-radius: 15px;
+  padding: 25px;
+  max-width: 300px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+.review-card:hover {
+  transform: translateY(-5px);
+}
+.review-card p {
+  font-style: italic;
+}
+.stars {
+  color: gold;
+  margin: 10px 0;
+}
+.review-card h4 {
+  color: #ccc;
+}
+
+/* ===== MAP SECTION ===== */
+.map-section {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f8f8f8;
+}
+.map-section h2 {
+  margin-bottom: 20px;
+}
+.map-container iframe {
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  max-width: 100%;
+}
+/* ===== RESERVE BUTTON ===== */
+.reserve-btn {
+  display: inline-block;
+  margin-top: 25px;
+  background: #25d366; /* WhatsApp green */
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.reserve-btn:hover {
+  background: #20b358;
+  transform: scale(1.05);
+}
